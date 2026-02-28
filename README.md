@@ -1,2 +1,1 @@
-# PRODIGY_ML_03
-Task 03-Image Classification using SVM – Dogs vs Cats
+This project uses a self-collected Cats and Dogs image dataset created specifically for this classification task.
